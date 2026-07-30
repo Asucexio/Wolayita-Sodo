@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Visit Wolayita</title>
+    <style>
+
+      
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7f2;
+    color:#333;
+    line-height:1.7;
+}
+
+ 
+
+header{
+    background:linear-gradient(90deg,#ef544e,#26ff31);
+    color:white;
+    padding:20px 50px;
+    position:sticky;
+    top:0;
+}
+
+header h1{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:15px;
+    letter-spacing:2px;
+}
+nav{
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 12px;
+    font-size:18px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:gold;
+}
+main{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+}
+section{
+    background:white;
+    padding:35px;
+    margin-bottom:40px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+}
+
+section h2{
+    color:#1b5e20;
+    margin-bottom:20px;
+    font-size:32px;
+    text-align:center;
+}
+
+section h3{
+    color:#2e7d32;
+    margin:20px 0 10px;
+    font-size:24px;
+}
+
+p{
+    text-align:justify;
+    margin-bottom:15px;
+    font-size:17px;
+}
+#home{
+    text-align:center;
+}
+
+#home img{
+    width:100%;
+    max-width:500px;
+    height: 100%S;
+    object-fit:fill;
+    border-radius:15px;
+    margin:20px auto;
+    display:block;
+}
+#home p{
+    text-align:center;
+    font-size:18px;
+}
+
+img{
+    width:100%;
+    max-width:600px;
+    display:block;
+    margin:20px auto;
+    border-radius:12px;
+    transition:.4s;
+}
+
+img:hover{
+    transform:scale(1.03);
+}
+
+
+
+article{
+    background:#f9f9f9;
+    border-left:6px solid #2e7d32;
+    padding:20px;
+    margin:30px 0;
+    border-radius:10px;
+}
+ 
+
+ul,
+ol{
+    margin-left:30px;
+    margin-top:15px;
+}
+
+li{
+    margin:10px 0;
+    font-size:17px;
+}
+
+/* Button */
+
+button{
+    display:block;
+    margin:25px auto;
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    font-size:18px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1b5e20;
+    transform:translateY(-3px);
+}
+ 
+
+#contact p{
+    text-align:center;
+    font-size:18px;
+}
+
+ 
+
+section:last-of-type{
+    text-align:center;
+}
+
+section:last-of-type img{
+    width:30%;
+    min-width:250px;
+    height:200px;
+    object-fit:cover;
+    display:inline-block;
+    margin:10px;
+}
+ 
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:30px;
+    font-size:18px;
+}
+
+ 
+
+hr{
+    border:none;
+    height:2px;
+    background:#de5454;
+    margin:30px 0;
+}
+
+        .map {
+            width: 100%;
+            height: 500px;
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        .gallery {
+    padding: 60px 20px;
+    text-align: center;
+    background: #f4f7f2;
+}
+
+.gallery h2 {
+    margin-bottom: 20px;
+    color: #2e7d32;
+    font-size: 2rem;
+}
+
+.slider {
+    width: 90%;
+    max-width: 900px;
+    height: 500px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.slides {
+    display: flex;
+    width: 800%;
+    height: 100%;
+    animation: slide 24s infinite;
+}
+
+.slides img {
+    width: 12.5%;
+    height: 100%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+@keyframes slide {
+    0%,10% { transform: translateX(0); }
+    12.5%,22.5% { transform: translateX(-12.5%); }
+    25%,35% { transform: translateX(-25%); }
+    37.5%,47.5% { transform: translateX(-37.5%); }
+    50%,60% { transform: translateX(-50%); }
+    62.5%,72.5% { transform: translateX(-62.5%); }
+    75%,85% { transform: translateX(-75%); }
+    87.5%,100% { transform: translateX(-87.5%); }
+}
+
+ 
+
+/* @media(max-width:768px){
+
+header{
+    padding:20px;
+}
+
+header h1{
+    font-size:30px;
+}
+
+nav a{
+    display:block;
+    margin:10px 0;
+}
+
+section{
+    padding:20px;
+}
+
+#home img{
+    height:250px;
+}
+
+section:last-of-type img{
+    width:100%;
+    height:auto;
+}
+
+} */
+
+</style>
+ 
+    
+</head>
+
+<body>
+
+<header>
+    <h1>Visit Wolayita</h1>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#about">About</a> |
+        <a href="#places">Attractions</a> |
+        <a href="#geography">Geography</a> |
+        <a href="#trip">Plan Your Trip</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<hr>
+
+<main>
+
+<section id="home">
+    <h2>Discover the Beauty of Wolayita</h2>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrQ4Vq2-9ABwTpCUmDZup_3d86blCC1MYi5xxy82rjSg&s=10" alt="Beautiful view of Wolayita">
+
+    <p>
+        Welcome to Wolayita, one of Ethiopia's most beautiful destinations.
+        Discover breathtaking mountains, rich cultural traditions,
+        friendly communities, delicious food, and unforgettable adventures.
+    </p>
+    
+</section>
+
+<hr>
+
+<section id="about">
+    <h2>About Wolayita</h2>
+
+    <p>
+        Wolayita is located in southern Ethiopia. It is known for its rich
+        history, fertile land, beautiful landscapes, Mount Damota,
+        traditional culture, and warm hospitality.
+    </p>
+
+    <h3>Highlights</h3>
+
+    <ul>
+        <li>Mount Damota</li>
+        <li>Lake Abaya</li>
+        <li>Traditional Culture</li>
+        <li>Beautiful Landscapes</li>
+        <li>Historic Towns</li>
+    </ul>
+</section>
+
+<hr>
+
+<section id="places">
+
+    <h2>Top Attractions</h2>
+
+    <article>
+        <h3>Mount Damota</h3>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAl-USl56j1MfQ0UixAI_UbYv-q8wUNAbcD9vLZPo2_Q&s=10" alt="Mount Damota">
+
+        <p>
+            One of the highest mountains in southern Ethiopia with amazing
+            panoramic views.
+        </p>
+    </article>
+
+    <article>
+        <h3>Natural Beauty</h3>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5-jaVS_z1VqLp_qVx6Ar9eiiJA0TOOOSTEKVMVpJyuw&s=10" alt="Nature">
+
+        <p>
+            Enjoy forests, rivers, green valleys, and beautiful scenery.
+        </p>
+    </article>
+
+    <article>
+        <h3>Culture and Traditions</h3>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAStK-JhivAqD7NVYp_HwSzJUMRvgyMVUB6U0uPwhX-g&s=10" alt="Traditional dance">
+
+        <p>
+            Experience Wolayita's traditional dances, music, clothing,
+            festivals, and local cuisine.
+        </p>
+    </article>
+
+</section>
+
+<hr>
+
+<section id="geography">
+
+    <h2>Geography</h2>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOKEHuG9vfBtl_tOBqlT2JD7np6qWg5qLgTvG6cDavJw&s=10" alt="Map of Wolayita">
+
+    <p>
+        Wolayita is located about 300 km south of Addis Ababa and is bordered
+        by Lake Abaya, the Omo River, Bilate River, and neighboring zones.
+    </p>
+     <h2 style="text-align:center;">Location</h2>
+
+    <div class="map">
+        <iframe
+            src="https://www.google.com/maps?q=Addis%20Ababa,Ethiopia&output=embed"
+            allowfullscreen
+            loading="lazy">
+        </iframe>
+    </div>
+
+</section>
+
+<hr>
+
+<section>
+
+    <h2>Why Visit Wolayita?</h2>
+
+    <ol>
+        <li>Beautiful mountains</li>
+        <li>Rich cultural heritage</li>
+        <li>Friendly people</li>
+        <li>Traditional food</li>
+        <li>Adventure tourism</li>
+        <li>Historical sites</li>
+    </ol>
+    <map name="dfh">
+        <area shape="rect" coords="0,0,100,100" href="logo.html" alt="Logo">
+    </map>
+
+</section>
+
+<hr>
+
+<section id="trip">
+
+    <h2>Plan Your Trip</h2>
+
+    <p>
+        Plan your adventure today. Find hotels, local guides, transportation,
+        and travel information for an unforgettable experience.
+    </p>
+
+    <button>Explore Now</button>
+
+</section>
+
+<hr>
+
+<section id="contact">
+
+    <h2>Contact</h2>
+
+    <p>Email: wolayita2@Gmail.com</p>
+
+    <p>Phone: +251 910113474</p>
+
+    <p>Location: Wolayita, Ethiopia</p>
+    <dl>
+        <dt>Office Hours:</dt>
+        <dd>9:00 AM - 5:00 PM</dd>
+    </dl>
+
+</section>
+<section class="gallery">
+    <h2>Gallery</h2>
+
+    <div class="slider">
+        <div class="slides">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAl-USl56j1MfQ0UixAI_UbYv-q8wUNAbcD9vLZPo2_Q&s=10" alt="Mount Damota">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5-jaVS_z1VqLp_qVx6Ar9eiiJA0TOOOSTEKVMVpJyuw&s=10" alt="Traditional Dance">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOKEHuG9vfBtl_tOBqlT2JD7np6qWg5qLgTvG6cDavJw&s=10" alt="Lake Abaya">
+
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000" alt="Nature">
+
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1000" alt="Mountain">
+
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1000" alt="Forest">
+
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1000" alt="Landscape">
+
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1000" alt="Scenery">
+        </div>
+    </div>
+</section>
+
+</main>
+
+<hr>
+
+<footer>
+
+    <p>&copy; 2026 Visit Wolayita. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
